@@ -1,0 +1,26 @@
+# Keep recursive searches out of generated data and build trees.
+results/
+build/
+build_*/
+build-*/
+cmake-build-*/
+CMakeFiles/
+/3rd/**/build/
+/3rd/**/build_*/
+/3rd/**/build-*/
+/3rd/**/cmake-build-*/
+/3rd/**/CMakeFiles/
+/3rd/**/bin/
+/3rd/**/lib/
+/3rd/**/*.o
+/3rd/**/*.obj
+/3rd/**/*.a
+/3rd/**/*.so
+/3rd/**/*.so.*
+/3rd/**/*.dylib
+/3rd/**/*.dll
+/3rd/**/*.exe
+__pycache__/
+.venv
+codex/
+*.pdf
